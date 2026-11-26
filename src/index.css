@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #eaeaf0;
+  background: #0c0d12;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+
+  --background: #0c0d12;
+  --sidebar: #101117;
+  --surface: #14151d;
+  --surface-2: #181922;
+  --surface-3: #1d1e28;
+  --popover: #1c1d27;
+  --text: #eaeaf0;
+  --text-soft: #c1c1ce;
+  --muted: #898998;
+  --muted-2: #646473;
+  --border: rgba(235, 234, 255, 0.075);
+  --border-strong: rgba(235, 234, 255, 0.13);
+  --accent: #9c8bff;
+  --accent-strong: #ad9fff;
+  --accent-soft: rgba(156, 139, 255, 0.12);
+  --mint: #58d5be;
+  --mint-soft: rgba(88, 213, 190, 0.11);
+  --chart-grid: rgba(235, 234, 255, 0.075);
+  --shadow: 0 18px 70px rgba(0, 0, 0, 0.32);
+
+  color-scheme: dark;
+}
+
+:root[data-theme='light'] {
+  color: #292a35;
+  background: #f5f5f8;
+  --background: #f5f5f8;
+  --sidebar: #fbfbfd;
+  --surface: #ffffff;
+  --surface-2: #f8f8fb;
+  --surface-3: #f0eff5;
+  --popover: #ffffff;
+  --text: #292a35;
+  --text-soft: #4b4c58;
+  --muted: #737482;
+  --muted-2: #999aa5;
+  --border: rgba(35, 36, 54, 0.08);
+  --border-strong: rgba(35, 36, 54, 0.14);
+  --accent: #7460df;
+  --accent-strong: #6652d0;
+  --accent-soft: rgba(116, 96, 223, 0.1);
+  --mint: #178f7c;
+  --mint-soft: rgba(23, 143, 124, 0.09);
+  --chart-grid: rgba(35, 36, 54, 0.08);
+  --shadow: 0 18px 70px rgba(32, 29, 66, 0.09);
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 360px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+::selection {
+  color: white;
+  background: #7669bd;
+}
